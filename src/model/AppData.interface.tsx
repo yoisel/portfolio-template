@@ -13,12 +13,21 @@ export interface PortfolioPageItem {
   imagePosition?: 'left' | 'right';
 }
 
+export interface CarouselItem {
+  image: string;
+  title?: string;
+  description?: string;
+  caption?: string;
+}
+
 export interface PortfolioSection {
   id: string;
   title: string;
+  type?: 'default' | 'carousel';
   description?: string;
   backgroundImage?: string;
   portfolioPageItems?: PortfolioPageItem[];
+  carouselItems?: CarouselItem[];
 }
 
 export interface SocialLinks {

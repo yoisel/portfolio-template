@@ -11,6 +11,33 @@
     },
     "sections": [
       {
+        "id": "gallery",
+        "title": "My Work Gallery",
+        "type": "carousel",
+        "description": "A visual journey through my professional experience",
+        "backgroundImage": "Universe",
+        "carouselItems": [
+          {
+            "image": "MathDark1",
+            "title": "Mathematics & Algorithms",
+            "description": "Deep learning and mathematical modeling",
+            "caption": "Advanced computational algorithms"
+          },
+          {
+            "image": "Networks",
+            "title": "Network Systems",
+            "description": "Building scalable network architectures",
+            "caption": "Cloud infrastructure and networking"
+          },
+          {
+            "image": "Signals",
+            "title": "Signal Processing",
+            "description": "Digital signal processing applications",
+            "caption": "Real-time signal analysis"
+          }
+        ]
+      },
+      {
         "id": "experience",
         "title": "Work Experience",
         "backgroundImage": "MathDark1",
@@ -102,6 +129,60 @@
     },
     "sections": [
       {
+        "id": "gallery",
+        "title": "Galería de mi Trabajo",
+        "type": "carousel",
+        "description": "Un recorrido visual por mi experiencia profesional",
+        "backgroundImage": "Universe",
+        "carouselItems": [
+          {
+            "image": "MathDark1",
+            "title": "Matemáticas y Algoritmos",
+            "description": "Aprendizaje profundo y modelado matemático",
+            "caption": "Algoritmos computacionales avanzados"
+          },
+          {
+            "image": "Networks",
+            "title": "Sistemas de Redes",
+            "description": "Construcción de arquitecturas escalables",
+            "caption": "Infraestructura en la nube y redes"
+          },
+          {
+            "image": "Signals",
+            "title": "Procesamiento de Señales",
+            "description": "Aplicaciones de procesamiento de señales digitales",
+            "caption": "Análisis de señales en tiempo real"
+          }
+        ]
+      },
+      {
+        "id": "gallery",
+        "title": "Galería de mi Trabajo",
+        "type": "carousel",
+        "description": "Un recorrido visual por mi experiencia profesional",
+        "backgroundImage": "Universe",
+        "carouselItems": [
+          {
+            "image": "MathDark1",
+            "title": "Matemáticas y Algoritmos",
+            "description": "Aprendizaje profundo y modelado matemático",
+            "caption": "Algoritmos computacionales avanzados"
+          },
+          {
+            "image": "Networks",
+            "title": "Sistemas de Redes",
+            "description": "Construcción de arquitecturas escalables",
+            "caption": "Infraestructura en la nube y redes"
+          },
+          {
+            "image": "Signals",
+            "title": "Procesamiento de Señales",
+            "description": "Aplicaciones de procesamiento de señales digitales",
+            "caption": "Análisis de señales en tiempo real"
+          }
+        ]
+      },
+      {
         "id": "experience",
         "title": "Experiencia Laboral",
         "backgroundImage": "MathDark1",
@@ -192,6 +273,60 @@
       "facebook": "https://facebook.com/random/"
     },
     "sections": [
+      {
+        "id": "gallery",
+        "title": "Ma Galerie de Travail",
+        "type": "carousel",
+        "description": "Un parcours visuel à travers mon expérience professionnelle",
+        "backgroundImage": "Universe",
+        "carouselItems": [
+          {
+            "image": "MathDark1",
+            "title": "Mathématiques et Algorithmes",
+            "description": "Apprentissage profond et modélisation mathématique",
+            "caption": "Algorithmes de calcul avancés"
+          },
+          {
+            "image": "Networks",
+            "title": "Systèmes de Réseaux",
+            "description": "Construction d'architectures évolutives",
+            "caption": "Infrastructure cloud et réseaux"
+          },
+          {
+            "image": "Signals",
+            "title": "Traitement du Signal",
+            "description": "Applications de traitement du signal numérique",
+            "caption": "Analyse des signaux en temps réel"
+          }
+        ]
+      },
+      {
+        "id": "gallery",
+        "title": "Ma Galerie de Travail",
+        "type": "carousel",
+        "description": "Un parcours visuel à travers mon expérience professionnelle",
+        "backgroundImage": "Universe",
+        "carouselItems": [
+          {
+            "image": "MathDark1",
+            "title": "Mathématiques et Algorithmes",
+            "description": "Apprentissage profond et modélisation mathématique",
+            "caption": "Algorithmes de calcul avancés"
+          },
+          {
+            "image": "Networks",
+            "title": "Systèmes de Réseaux",
+            "description": "Construction d'architectures évolutives",
+            "caption": "Infrastructure cloud et réseaux"
+          },
+          {
+            "image": "Signals",
+            "title": "Traitement du Signal",
+            "description": "Applications de traitement du signal numérique",
+            "caption": "Analyse des signaux en temps réel"
+          }
+        ]
+      },
       {
         "id": "experience",
         "title": "Expérience Professionnelle",

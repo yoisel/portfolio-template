@@ -1,0 +1,97 @@
+{
+  "title": "Lazer Dry Ice",
+  "avatarImage": "Avatar",
+  "theme": "grayscaleTheme",
+  "social": {
+    "instagram": "https://www.instagram.com/ldi_auto_garage"
+  },
+  "sections": [
+    {
+      "id": "about-us",
+      "title": "About Us",
+      "backgroundImage": "CarSchema",
+      "portfolioPageItems": [
+        {
+          "contents": [
+            "Our garage was founded in [Year] with a passion for preserving automotive history and enhancing vehicle performance. Our mission is to provide top-notch care for classic cars and modern vehicles alike, combining traditional craftsmanship with cutting-edge technology. Over the years, we have built a reputation for excellence, reliability, and a deep love for all things automotive."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "",
+      "portfolioPageItems": [
+        {
+          "title": "Meet the Team",
+          "contents": [
+            "Our team is composed of highly skilled technicians, each with a unique specialty. [Technician Name], our master mechanic, has over 20 years of experience in engine rebuilds and tuning. [Technician Name], our electrical expert, is known for his meticulous diagnostics and wiring skills. Our body and paint specialist, [Technician Name], transforms cars with his artistic touch and precision. Every member of our team is dedicated to delivering outstanding results and ensuring customer satisfaction."
+          ],
+          "image": "MeetTheTeam"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Services",
+      "portfolioPageItems": [
+        {
+          "title": "Dry Ice Cleaning Treatments",
+          "contents": [
+            "Dry ice cleaning is an eco-friendly and effective method for removing dirt, grime, and contaminants from vehicle surfaces. The process involves blasting dry ice pellets at high speeds, which sublimate upon impact, lifting away debris without damaging the underlying material. Benefits include no secondary waste, non-abrasive cleaning, and safe use on delicate components."
+          ],
+          "image": "DryIceTreatment",
+          "imagePosition": "right"
+        },
+        {
+          "title": "Restoration of Classic Cars",
+          "contents": [
+            "Our restoration projects breathe new life into classic vehicles, preserving their original charm while enhancing performance and reliability. We handle everything from bodywork and paint to engine rebuilding and electrical upgrades. Each project is a labor of love, meticulously executed to bring your vintage car back to its former glory."
+          ],
+          "image": "Garage2"
+        },
+        {
+          "title": "Electricity Work",
+          "contents": [
+            "We offer comprehensive electrical services, including:",
+            "- **Wiring**: Installation and repair of vehicle wiring systems.",
+            "- **Diagnostics**: Advanced diagnostics to identify and fix electrical issues.",
+            "- **Repairs**: Efficient repair of electrical components to ensure optimal vehicle performance."
+          ],
+          "image": "Garage3",
+          "imagePosition": "right"
+        },
+        {
+          "title": "Engine Work",
+          "contents": [
+            "Our engine services include rebuilding, tuning, and repairs. Whether it's increasing horsepower, enhancing fuel efficiency, or fixing a stubborn issue, our experienced technicians ensure your engine runs smoothly and powerfully."
+          ],
+          "image": "Garage4"          
+        },
+        {
+          "title": "Body and Painting",
+          "contents": [
+            "From minor touch-ups to full body restoration, our bodywork and painting services are designed to make your car look its best. We use high-quality materials and precise techniques to deliver flawless finishes and customizations."
+          ],
+          "image": "Garage1",
+           "imagePosition": "right"
+        }
+      ]
+    },
+    {
+      "id": "contact-us",
+      "title": "Contact Us",
+      "description": "Get in touch with us!",
+      "portfolioPageItems": [
+        {
+          "title": "Contact Information",
+          "contents": [
+            "- **WhatsApp/Phone**: [Your WhatsApp Number / Phone Number]",
+            "- **Location and Hours**: Visit us at [Your Address], call us at [Your Phone Number], or email us at [Your Email]. Our operating hours are [Your Hours of Operation]. We look forward to serving you!"
+          ],
+          "image": "Maps"
+        }
+      ]
+    }
+  ]
+}

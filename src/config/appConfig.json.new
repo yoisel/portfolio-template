@@ -1,0 +1,256 @@
+{
+  "en": {
+    "title": "Precision Auto Electronics",
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/precision-auto-electronics"
+    },
+    "theme": "pae-theme",
+    "sections": [
+      {
+        "id": "home",
+        "title": "Home",
+        "type": "default",
+        "portfolioPageItems": [
+          {
+            "title": "Precision Auto Electronics for Luxury & EV Platforms",
+            "contents": [
+              "ECU reprogramming, custom microcontroller development, CAN/LIN integration, and diagnostic services for Ferrari, Lamborghini, McLaren, Bentley, and other premium automotive platforms.",
+              "Dubai • Remote Services Available • English / Español"
+            ],
+            "imagePosition": "right"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "title": "Services",
+        "type": "default",
+        "portfolioPageItems": [
+          {
+            "title": "ECU Programming & Repair",
+            "contents": [
+              "Complete ECU diagnostics, reprogramming, and component-level repairs.",
+              "• ECU flashing and calibration",
+              "• Component-level circuit board repair",
+              "• Custom firmware development",
+              "• Immobilizer programming"
+            ]
+          },
+          {
+            "title": "Advanced Diagnostics",
+            "contents": [
+              "Professional diagnostic equipment for complex automotive electronic systems.",
+              "• CAN/LIN bus analysis",
+              "• Real-time data acquisition",
+              "• Multi-protocol compatibility",
+              "• Fault code analysis"
+            ]
+          },
+          {
+            "title": "Custom Solutions",
+            "contents": [
+              "Microcontroller programming and automotive electronics development.",
+              "• Arduino/ESP32 programming",
+              "• PCB design and prototyping",
+              "• System integration",
+              "• Hardware development"
+            ]
+          },
+          {
+            "title": "EV & Hybrid Systems",
+            "contents": [
+              "Electric and hybrid vehicle electronic system services.",
+              "• Battery management systems",
+              "• Charging system diagnostics",
+              "• Motor controller programming",
+              "• High-voltage safety protocols"
+            ]
+          },
+          {
+            "title": "Luxury Vehicle Specialist",
+            "contents": [
+              "Services for premium automotive brands with specialized requirements.",
+              "• Ferrari, Lamborghini, McLaren",
+              "• Bentley, Rolls-Royce, Aston Martin",
+              "• Porsche, BMW, Mercedes-Benz",
+              "• OEM-level diagnostic access"
+            ]
+          },
+          {
+            "title": "Remote Support",
+            "contents": [
+              "Global remote diagnostics and programming via secure connections.",
+              "• Remote ECU programming",
+              "• Technical consultation"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portfolio",
+        "title": "Portfolio",
+        "type": "carousel",
+        "carouselItems": [
+          {
+            "image": "dunes-car.png",
+            "title": "Luxury Vehicle ECU Programming",
+            "description": "Custom ECU programming for high-performance vehicles"
+          },
+          {
+            "image": "dunes-car-2.png",
+            "title": "Advanced Diagnostics",
+            "description": "Complex automotive electronic systems diagnosis"
+          },
+          {
+            "image": "car-schema.png",
+            "title": "Custom Electronics Solutions",
+            "description": "Bespoke electronic solutions for automotive applications"
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "type": "default",
+        "portfolioPageItems": [
+          {
+            "title": "Get in Touch",
+            "contents": [
+              "We provide services globally through our remote diagnostic capabilities.",
+              "Request a consultation to discuss your automotive electronics needs."
+            ],
+            "link": "#",
+            "linkText": "Request Consultation"
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "title": "Precision Auto Electronics",
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/precision-auto-electronics"
+    },
+    "theme": "pae-theme",
+    "sections": [
+      {
+        "id": "home",
+        "title": "Inicio",
+        "type": "default",
+        "portfolioPageItems": [
+          {
+            "title": "Precision Auto Electronics para Plataformas de Lujo y Vehículos Eléctricos",
+            "contents": [
+              "Reprogramación de ECU, desarrollo de microcontroladores personalizados, integración CAN/LIN y servicios de diagnóstico para Ferrari, Lamborghini, McLaren, Bentley y otras plataformas automotrices premium.",
+              "Dubái • Servicios Remotos Disponibles • Inglés / Español"
+            ],
+            "imagePosition": "right"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "title": "Servicios",
+        "type": "default",
+        "portfolioPageItems": [
+          {
+            "title": "Programación y Reparación de ECU",
+            "contents": [
+              "Diagnóstico completo de ECU, reprogramación y reparaciones a nivel de componentes.",
+              "• Calibración y programación de ECU",
+              "• Reparación de placas de circuito a nivel de componentes",
+              "• Desarrollo de firmware personalizado",
+              "• Programación de inmovilizadores"
+            ]
+          },
+          {
+            "title": "Diagnóstico Avanzado",
+            "contents": [
+              "Equipamiento profesional de diagnóstico para sistemas electrónicos automotrices complejos.",
+              "• Análisis de bus CAN/LIN",
+              "• Adquisición de datos en tiempo real",
+              "• Compatibilidad multi-protocolo",
+              "• Análisis de códigos de falla"
+            ]
+          },
+          {
+            "title": "Soluciones Personalizadas",
+            "contents": [
+              "Programación de microcontroladores y desarrollo de electrónica automotriz.",
+              "• Programación de Arduino/ESP32",
+              "• Diseño y prototipado de PCB",
+              "• Integración de sistemas",
+              "• Desarrollo de hardware"
+            ]
+          },
+          {
+            "title": "Sistemas EV e Híbridos",
+            "contents": [
+              "Servicios de sistemas electrónicos para vehículos eléctricos e híbridos.",
+              "• Sistemas de gestión de baterías",
+              "• Diagnóstico de sistemas de carga",
+              "• Programación de controladores de motor",
+              "• Protocolos de seguridad de alto voltaje"
+            ]
+          },
+          {
+            "title": "Especialista en Vehículos de Lujo",
+            "contents": [
+              "Servicios para marcas automotrices premium con requisitos especializados.",
+              "• Ferrari, Lamborghini, McLaren",
+              "• Bentley, Rolls-Royce, Aston Martin",
+              "• Porsche, BMW, Mercedes-Benz",
+              "• Acceso a diagnóstico nivel OEM"
+            ]
+          },
+          {
+            "title": "Soporte Remoto",
+            "contents": [
+              "Diagnóstico y programación remota global a través de conexiones seguras.",
+              "• Programación remota de ECU",
+              "• Consultoría técnica"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portfolio",
+        "title": "Portafolio",
+        "type": "carousel",
+        "carouselItems": [
+          {
+            "image": "dunes-car.png",
+            "title": "Programación ECU de Vehículos de Lujo",
+            "description": "Programación ECU personalizada para vehículos de alto rendimiento"
+          },
+          {
+            "image": "dunes-car-2.png",
+            "title": "Diagnóstico Avanzado",
+            "description": "Diagnóstico de sistemas electrónicos automotrices complejos"
+          },
+          {
+            "image": "car-schema.png",
+            "title": "Soluciones Electrónicas Personalizadas",
+            "description": "Soluciones electrónicas a medida para aplicaciones automotrices"
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contacto",
+        "type": "default",
+        "portfolioPageItems": [
+          {
+            "title": "Contáctenos",
+            "contents": [
+              "Prestamos servicios globalmente a través de nuestras capacidades de diagnóstico remoto.",
+              "Solicite una consulta para discutir sus necesidades de electrónica automotriz."
+            ],
+            "link": "#",
+            "linkText": "Solicitar Consulta"
+          }
+        ]
+      }
+    ]
+  }
+}

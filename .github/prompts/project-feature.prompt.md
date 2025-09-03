@@ -22,6 +22,7 @@ mode: agent
 - DETERMINE interface transformation requirements
 - ARCHITECT new file structures adhering to project conventions
 - INVESTIGATE comparable components/patterns to ENSURE consistency
+- CODING GUIDELINES for creating a new site variant are specified in `.github/prompts/project-create-site.prompt.md`
 
 ---
 

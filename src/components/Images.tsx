@@ -8,7 +8,15 @@ import signalsDark from '../assets/ai-generated/signals-dark.jpg';
 import universe from '../assets/ai-generated/universe.jpg';
 import education from '../assets/ai-generated/education.jpg';
 
-import avatar from '../assets/woman-face-cartoon.jpg';
+import avatar from '../assets/logo.jpg';
+
+// Automotive images
+import carSchema from '../assets/automotive/car-schema.jpg';
+import dunesCar from '../assets/automotive/porche-desert.jpg';
+import dunesCar2 from '../assets/automotive/dunes-car-2.jpg';
+import dunes from '../assets/automotive/dunes.jpg';
+import garageSample2 from '../assets/automotive/garage-sample-2.jpg';
+import dryIceTreatment from '../assets/automotive/dry-ice-treatment.jpg';
 
 const _Images = {
   MathDark2: mathDark2,
@@ -20,7 +28,14 @@ const _Images = {
   Signals: signals,
   SignalsDark: signalsDark,
   Universe: universe,
-  Avatar: avatar
+  Avatar: avatar,
+  // Automotive images
+  CarSchema: carSchema,
+  DunesCar: dunesCar,
+  DunesCar2: dunesCar2,
+  Dunes: dunes,
+  GarageSample2: garageSample2,
+  DryIceTreatment: dryIceTreatment
 };
 
 export const Images: { [key: string]: string } & typeof _Images = _Images;

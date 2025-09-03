@@ -1,5 +1,5 @@
 import { Images } from '../components/Images';
-import { grayscaleTheme } from '../themes/grayscale';
+import { paeTheme } from '../themes/pae-theme';
 import { AppConfig, PortfolioPageItem, PortfolioSection } from './AppData.interface';
 import * as yup from 'yup';
 
@@ -54,7 +54,7 @@ const resolveImports = (config: AppConfig): AppConfig => {
   if (config.avatarImage) {
     config.avatarImage = Images[config.avatarImage];
   }
-  config.theme = grayscaleTheme;
+  config.theme = paeTheme;
   config.sections.forEach((section: PortfolioSection) => {
     if (section.backgroundImage) {
       section.backgroundImage = Images[section.backgroundImage];

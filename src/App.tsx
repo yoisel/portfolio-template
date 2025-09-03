@@ -3,12 +3,12 @@ import { useEffect, useLayoutEffect, useState } from 'react';
 
 import { AppHeader } from './components/AppHeader';
 import { AppContents } from './components/AppContents';
-import { darkBlueTheme } from './themes/dark-blue';
+import { paeTheme } from './themes/pae-theme';
 
 import { MultiLangAppConfig, LanguageOption } from './model/AppData.interface';
 import appConfigJson from './config/appConfig.json';
 
-const theme = createTheme(darkBlueTheme);
+const theme = createTheme(paeTheme);
 
 const LANGUAGES: LanguageOption[] = [
   { code: 'en', label: 'English', flag: 'GB' },

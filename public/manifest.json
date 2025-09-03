@@ -1,19 +1,19 @@
 {
-  "short_name": "Portfolio",
-  "name": "Portfolio React App",
+  "short_name": "PAE Portfolio",
+  "name": "Precision AutoElectronics Portfolio",
   "icons": [
     {
-      "src": "programming.ico",
+      "src": "favicon.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     },
     {
-      "src": "programming192.png",
+      "src": "logo192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "programming512.png",
+      "src": "logo512.png",
       "type": "image/png",
       "sizes": "512x512"
     }
